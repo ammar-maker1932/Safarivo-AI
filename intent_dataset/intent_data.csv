@@ -1,0 +1,84 @@
+
+text,intent
+I want to visit Hunza,destination_request
+Let's go to Skardu,destination_request
+Suggest a destination for my trip,destination_request
+I want to travel to Naran,destination_request
+Which place should I visit in Pakistan,destination_request
+Recommend a beautiful place,destination_request
+I want to explore the northern areas,destination_request
+Tell me about Murree,destination_request
+I want to visit mountains,destination_request
+Suggest a place with lakes,destination_request
+My budget is 50000,budget_provided
+I have 30 thousand rupees,budget_provided
+We can spend 100000,budget_provided
+My budget is limited,budget_provided
+I want a cheap trip,budget_provided
+I can spend around 80000,budget_provided
+Our total budget is 60k,budget_provided
+I don't want to spend too much,budget_provided
+We have 150000 for travel,budget_provided
+Can you plan a trip within 40k,budget_provided
+I want to travel for 5 days,duration_provided
+Plan a 3 day trip,duration_provided
+We have one week,duration_provided
+I want to stay for two nights,duration_provided
+Make a 10 day itinerary,duration_provided
+How many days should I spend in Hunza,duration_provided
+I am travelling for 4 days,duration_provided
+Plan my weekend trip,duration_provided
+I want a short trip,duration_provided
+We will stay for 7 nights,duration_provided
+We are 4 people,travellers_provided
+I am travelling alone,travellers_provided
+We are a couple,travellers_provided
+Plan a trip for 6 people,travellers_provided
+We are travelling with family,travellers_provided
+There will be 3 travellers,travellers_provided
+We are 2 friends,travellers_provided
+I want a family vacation,travellers_provided
+We are travelling in a group,travellers_provided
+There are five of us,travellers_provided
+I want to travel with my parents,travellers_provided
+I love hiking,interest_provided
+I want adventure activities,interest_provided
+I like lakes and mountains,interest_provided
+I want a peaceful vacation,interest_provided
+I am interested in camping,interest_provided
+I want to explore nature,interest_provided
+I love photography,interest_provided
+I want to visit historical places,interest_provided
+I prefer road trips,interest_provided
+I want to enjoy snowfall,interest_provided
+Make a travel itinerary,itinerary_request
+Plan my whole trip,itinerary_request
+Create a day by day travel plan,itinerary_request
+What should I do each day,itinerary_request
+Help me plan my vacation,itinerary_request
+Make a complete tour plan,itinerary_request
+Plan my holidays,itinerary_request
+Give me a travel schedule,itinerary_request
+Prepare a trip plan,itinerary_request
+Organize my journey,itinerary_request
+I am leaving from Islamabad,starting_city_provided
+I will start from Lahore,starting_city_provided
+My starting point is Rawalpindi,starting_city_provided
+We are departing from Karachi,starting_city_provided
+I will travel from Peshawar,starting_city_provided
+We are starting our journey from Faisalabad,starting_city_provided
+I am from Multan,starting_city_provided
+We will leave from Abbottabad,starting_city_provided
+Our departure city is Islamabad,starting_city_provided
+I will start from my city,starting_city_provided
+Hello,greeting
+Hi,greeting
+Hey,greeting
+Assalamualaikum,greeting
+Salam,greeting
+Good morning,greeting
+How are you,greeting
+Thanks,gratitude
+Thank you,gratitude
+That was helpful,gratitude
+Thank you for your help,gratitude
